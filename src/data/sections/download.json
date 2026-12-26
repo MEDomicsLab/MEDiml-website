@@ -14,10 +14,16 @@
         "href": "@releases/MEDiml-app-{version}-win.exe"
       },
       {
-        "label": "macOS",
+        "label": "macOS Apple Silicon",
         "file": ".dmg",
-        "os": "mac",
-        "href": "@releases/MEDiml-app-{version}-mac.dmg"
+        "os": "mac-arm64",
+        "href": "@releases/MEDiml-app-{version}-mac-arm64.dmg"
+      },
+      {
+        "label": "macOS Intel",
+        "file": ".dmg",
+        "os": "mac-x64",
+        "href": "@releases/MEDiml-app-{version}-mac-x64.dmg"
       },
       {
         "label": "Linux",

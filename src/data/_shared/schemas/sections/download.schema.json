@@ -44,7 +44,7 @@
               },
               "os": {
                 "type": "string",
-                "enum": ["windows", "mac", "linux"]
+                "enum": ["windows", "mac-arm64", "mac-x64", "linux"]
               },
               "href": {
                 "$ref": "../common.schema.json#/definitions/href"
